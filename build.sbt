@@ -28,10 +28,10 @@ scalacOptions := Seq(
 )
 
 // override vulnerable transitive log4j-core dependency (CVE fix)
-dependencyOverrides += "org.apache.logging.log4j" % "log4j-core" % "2.25.4"
+dependencyOverrides += "org.apache.logging.log4j" % "log4j-core" % "2.25.6"
 
 // sbt plugin dependencies
-addSbtPlugin("com.github.sbt" % "sbt-release" % "1.4.0")
+addSbtPlugin("com.github.sbt" % "sbt-release" % "1.6.0")
 
 // scripted tests configuration
 scriptedBufferLog := false
